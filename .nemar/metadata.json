@@ -1,9 +1,41 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS of auditory and visual responses in newly implanted adult cochlear implant users (Shader et al. 2022)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant recipients during auditory and visual stimulation. Data were recorded with a NIRx continuous-wave system at 760 and 850 nm and converted to BIDS-NIRS (SNIRF format). The recordings accompany a study of contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at two wavelengths (760 and 850 nm) using a template probe layout. The task (AVCI) included 576 stimulus events across 12 recordings, totaling about 6.5 hours. Raw SNIRF files were converted to BIDS without filtering or resampling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Maureen Shader": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Cochlear Implantation",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019929"
+    },
+    {
+      "term": "Auditory Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001303"
+    },
+    {
+      "term": "Speech Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
+    },
+    {
+      "term": "visual stimulation"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17632/377b4ff8p6",
@@ -26,45 +58,31 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Auditory- and visual-evoked activity in newly implanted adult CI recipients (fNIRS)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "75.62 MB (13 files)"
+    "796 MB (110 files)"
   ],
   "formats": [
+    ".evt",
+    ".hdr",
+    ".inf",
     ".json",
+    ".mat",
+    ".md",
+    ".png",
+    ".py",
+    ".set",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tpl",
+    ".tsv",
+    ".txt",
+    ".wl1",
+    ".wl2"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant (CI) recipients during auditory and visual stimulation. Data were recorded with a NIRx continuous-wave system at 760 and 850 nm and are provided in BIDS-NIRS format (SNIRF). The recordings underlie a study of contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation.",
-  "methods_description": "Continuous-wave fNIRS recorded with a NIRx device at 760 and 850 nm in an auditory/visual task (AVCI). Optode positions come from the NIRx probe template. The release contains 576 events across 12 recordings, totalling about 6.5 hours. Signals are raw CW intensity, converted to SNIRF without filtering or resampling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "cochlear implant"
-    },
-    {
-      "term": "Auditory Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001303"
-    },
-    {
-      "term": "speech perception"
-    },
-    {
-      "term": "cross-modal plasticity"
-    },
-    {
-      "term": "SNIRF"
-    }
-  ],
-  "source_hash": "8258a092347db07c13b77cdf2631979dc267177f4793a4cdbc4913d7458c056b"
+  "source_hash": "09047d20b778525d9f7617127ebb5c4ad410878913933b6f48c46eeafb945312"
 }
