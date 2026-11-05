@@ -1,0 +1,55 @@
+# Auditory- and visual-evoked activity in newly implanted adult CI recipients (fNIRS)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+Data reported in Shader et al., (2022) Contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation,
+
+## Source
+
+- Repository: mendeley (mendeley:377b4ff8p6)
+- URL: https://doi.org/10.17632/377b4ff8p6
+- Creators (repository metadata): Maureen Shader
+- Publication year: 2022
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- Associated paper: doi:10.1016/j.isci.2022.104737 (Contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation) [paper link (confirmed, reverse;title)]
+
+## Contents of this copy
+
+- Recordings converted: 12 of 12 selected (snirf files in the release); subjects: 12; total duration: 6.521 h.
+- fNIRS recording files found by the census, by format: {'snirf': 12, 'nirx': 12}. Only the snirf files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'inf': 12, 'mat': 12, 'tpl': 12, 'wl1': 12, 'set': 12, 'hdr': 12, 'evt': 12, 'wl2': 12}. They stay available from the source repository.
+- Tasks (BIDS task labels): AVCI.
+- Device (census): NIRx.
+- Wavelengths (census, nm): 760; 850.
+- Signal type (census): raw CW intensity (NIRx .wl1/.wl2); raw CW intensity (SNIRF dataType 1).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 1248}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 12 converted subjects. The release has no per-subject demographic table, so only participant_id is given.
+- Dataset title (repository metadata): newly implanted adult cochlear-implant (CI) recipients. See the associated paper (doi:10.1016/j.isci.2022.104737) for participant details; no per-subject demographics are converted.
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 12 of 12 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+
+## Optode positions
+
+- Positions stored in the source files were kept as they are (dimensions seen: [3]). Coordinate frame: Optode positions as stored in the source SNIRF files, not transformed. The files were written by MNE-Python and carry the tag MNE_coordFrame=4 (MNE head coordinates: RAS frame defined by nasion, LPA and RPA, which are stored among the probe landmarks), in metres. According to the census these positions come from the NIRx probe template, not from individual digitisation.
+- Census position class: (a) MNI / template 3D.
+
+## Events
+
+- 576 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Condition labels found by the census: stim1.0; stim15.0; stim2.0; stim3.0.
+
+## Known gaps
+
+- the event codes (source stim groups stim1.0, stim2.0, stim3.0, stim15.0; NIRx trigger codes 1, 2, 3, 15) are not described in the release files; trial_type keeps the source code, and its mapping to the auditory and visual conditions of the paper is not stated by the source.
+

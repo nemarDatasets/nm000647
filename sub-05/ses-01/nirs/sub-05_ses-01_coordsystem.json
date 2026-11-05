@@ -1,0 +1,5 @@
+{
+  "NIRSCoordinateSystem": "Other",
+  "NIRSCoordinateUnits": "m",
+  "NIRSCoordinateSystemDescription": "Optode positions as stored in the source SNIRF files, not transformed. The files were written by MNE-Python and carry the tag MNE_coordFrame=4 (MNE head coordinates: RAS frame defined by nasion, LPA and RPA, which are stored among the probe landmarks), in metres. According to the census these positions come from the NIRx probe template, not from individual digitisation."
+}

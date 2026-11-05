@@ -1,0 +1,9 @@
+{
+  "TaskName": "AVCI",
+  "SamplingFrequency": 3.90625,
+  "NIRSChannelCount": 104,
+  "NIRSSourceOptodeCount": 16,
+  "NIRSDetectorOptodeCount": 23,
+  "RecordingDuration": 1995.52,
+  "RecordingType": "continuous"
+}
