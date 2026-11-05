@@ -1,4 +1,4 @@
-# Auditory- and visual-evoked activity in newly implanted adult CI recipients (fNIRS)
+# fNIRS of auditory and visual responses in newly implanted adult cochlear implant users (Shader et al. 2022)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -53,3 +53,10 @@ Data reported in Shader et al., (2022) Contralateral dominance to speech in the 
 
 - the event codes (source stim groups stim1.0, stim2.0, stim3.0, stim15.0; NIRx trigger codes 1, 2, 3, 15) are not described in the release files; trial_type keeps the source code, and its mapping to the auditory and visual conditions of the paper is not stated by the source.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/mendeley_377b4ff8p6/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
+- Paper (not included as PDF: licence/availability): https://doi.org/10.1016/j.isci.2022.104737
