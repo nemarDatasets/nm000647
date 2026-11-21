@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of auditory and visual responses in newly implanted adult cochlear implant users (Shader et al. 2022)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant recipients during auditory and visual stimulation. Data were recorded with a NIRx continuous-wave system at 760 and 850 nm and converted to BIDS-NIRS (SNIRF format). The recordings accompany a study of contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at two wavelengths (760 and 850 nm) using a template probe layout. The task (AVCI) included 576 stimulus events across 12 recordings, totaling about 6.5 hours. Raw SNIRF files were converted to BIDS without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant recipients performing an auditory and visual task (AVCI). Data were acquired with a NIRx continuous-wave system at 760 and 850 nm and converted to BIDS-NIRS in SNIRF format. The recordings support the study of contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation.",
+  "methods_description": "Continuous-wave fNIRS recorded with a NIRx device at wavelengths of 760 and 850 nm, using a template-based probe layout. 12 subjects, 12 recordings (about 6.5 h total), 576 stimulus events. Raw CW intensity SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,26 +14,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "Cochlear Implantation",
+      "term": "cochlear implant"
+    },
+    {
+      "term": "auditory cortex"
+    },
+    {
+      "term": "speech perception"
+    },
+    {
+      "term": "visual cortex"
+    },
+    {
+      "term": "Cochlear Implants",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019929"
-    },
-    {
-      "term": "Auditory Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001303"
-    },
-    {
-      "term": "Speech Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
-    },
-    {
-      "term": "visual stimulation"
-    },
-    {
-      "term": "SNIRF"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003054"
     }
   ],
   "related_identifiers": [
@@ -64,7 +59,7 @@
     "nirs"
   ],
   "sizes": [
-    "796 MB (110 files)"
+    "872 MB (122 files)"
   ],
   "formats": [
     ".evt",
