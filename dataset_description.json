@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS of auditory and visual responses in newly implanted adult cochlear implant users (Shader et al. 2022)",
+  "Name": "Auditory- and visual-evoked activity in newly implanted adult CI recipients (fNIRS)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -23,5 +23,8 @@
       "URL": "https://doi.org/10.17632/377b4ff8p6"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.isci.2022.104737)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.isci.2022.104737).",
+  "EthicsApprovals": [
+    "Royal Victorian Eye and Ear Hospital human ethics committee"
+  ]
 }
