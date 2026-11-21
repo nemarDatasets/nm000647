@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS of auditory and visual responses in newly implanted adult cochlear implant users (Shader et al. 2022)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant recipients performing an auditory and visual task (AVCI). Data were acquired with a NIRx continuous-wave system at 760 and 850 nm and converted to BIDS-NIRS in SNIRF format. The recordings support the study of contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation.",
-  "methods_description": "Continuous-wave fNIRS recorded with a NIRx device at wavelengths of 760 and 850 nm, using a template-based probe layout. 12 subjects, 12 recordings (about 6.5 h total), 576 stimulus events. Raw CW intensity SNIRF files were converted to BIDS without filtering or resampling.",
+  "title": "Auditory- and visual-evoked activity in newly implanted adult CI recipients (fNIRS)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant recipients during auditory and visual stimulation. The data accompany a study of contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation. Recordings were acquired with a NIRx system at 760 and 850 nm and converted to BIDS-NIRS (SNIRF format).",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at two wavelengths (760 and 850 nm) using a template probe layout. Participants performed an auditory and visual task (AVCI) with 576 events across all runs. Raw CW intensity data were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -79,5 +79,5 @@
     ".wl1",
     ".wl2"
   ],
-  "source_hash": "09047d20b778525d9f7617127ebb5c4ad410878913933b6f48c46eeafb945312"
+  "source_hash": "33fd4481019695576e7629c80c7ba380f98a167e7f430d76d62cca36136b5a6b"
 }
