@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Auditory- and visual-evoked activity in newly implanted adult CI recipients",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant recipients during an auditory and visual task (AVCI). Continuous-wave recordings from 104 channels (16 sources, 23 detectors; 760 and 850 nm) were collected over the auditory cortex and are provided in BIDS-NIRS format with SNIRF files. The data underlie a study of contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation.",
-  "methods_description": "NIRx continuous-wave fNIRS recordings at 760 and 850 nm with 16 sources and 23 detectors (104 channels), sampled at 3.90625 Hz, lasting about 31.5 to 33.6 minutes per participant. Optode positions come from the NIRx probe template. Raw signals were converted to SNIRF/BIDS without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant recipients performing an auditory and visual evoked-activity task (AVCI). Recordings were made with a NIRx continuous-wave system (760 and 850 nm, 104 channels) and converted to BIDS-NIRS in SNIRF format. The data underlie a study of contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation.",
+  "methods_description": "Continuous-wave fNIRS recorded with a NIRx device at 3.90625 Hz using 16 sources and 23 detectors (104 channels, wavelengths 760 and 850 nm). Each subject had one session of about 32 minutes. Optode positions come from the NIRx probe template. Signals were not filtered or resampled during BIDS conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
