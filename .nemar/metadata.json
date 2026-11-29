@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Auditory- and visual-evoked activity in newly implanted adult CI recipients (fNIRS)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant recipients during auditory and visual stimulation. The data accompany a study of contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation. Recordings were acquired with a NIRx system at 760 and 850 nm and converted to BIDS-NIRS (SNIRF format).",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at two wavelengths (760 and 850 nm) using a template probe layout. Participants performed an auditory and visual task (AVCI) with 576 events across all runs. Raw CW intensity data were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant (CI) recipients performing an auditory and visual evoked-activity task (AVCI). Recordings were made with a continuous-wave NIRx system (760 and 850 nm; 104 channels; 16 sources, 23 detectors) and converted to BIDS-NIRS in SNIRF format. The data support investigation of cortical responses, including contralateral dominance to speech, in the auditory cortex immediately after cochlear implantation.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at 3.90625 Hz using 16 sources and 23 detectors (104 channels) at wavelengths of 760 and 850 nm. Each participant completed one session of about 31.5 to 33.6 minutes of the AVCI task. Optode positions come from the NIRx probe template. Raw SNIRF data were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,12 +23,10 @@
       "term": "speech perception"
     },
     {
-      "term": "visual cortex"
+      "term": "cross-modal plasticity"
     },
     {
-      "term": "Cochlear Implants",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003054"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -77,7 +75,8 @@
     ".tsv",
     ".txt",
     ".wl1",
-    ".wl2"
+    ".wl2",
+    ".yml"
   ],
-  "source_hash": "33fd4481019695576e7629c80c7ba380f98a167e7f430d76d62cca36136b5a6b"
+  "source_hash": "df1e4246c4fd76fcf0884e3e8c573d6ffca8ab7686bf30539b3269b68676c809"
 }
