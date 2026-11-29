@@ -1,5 +1,5 @@
 {
-  "Name": "Auditory- and visual-evoked activity in newly implanted adult CI recipients (fNIRS)",
+  "Name": "Auditory- and visual-evoked activity in newly implanted adult CI recipients",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -27,5 +27,5 @@
   "EthicsApprovals": [
     "Royal Victorian Eye and Ear Hospital human ethics committee"
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }
