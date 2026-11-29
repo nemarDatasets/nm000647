@@ -26,5 +26,6 @@
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.isci.2022.104737).",
   "EthicsApprovals": [
     "Royal Victorian Eye and Ear Hospital human ethics committee"
-  ]
+  ],
+  "Version": "1.0.2"
 }

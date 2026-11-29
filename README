@@ -1,4 +1,4 @@
-# fNIRS of auditory and visual responses in newly implanted adult cochlear implant users (Shader et al. 2022)
+# Auditory- and visual-evoked activity in newly implanted adult CI recipients (fNIRS)
 
 NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
@@ -26,6 +26,14 @@ Data reported in Shader et al., (2022) Contralateral dominance to speech in the 
 - Signal type (census): raw CW intensity (NIRx .wl1/.wl2); raw CW intensity (SNIRF dataType 1).
 - BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 1248}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
 
+## Files in this dataset (counted from the files)
+
+- 12 subjects (sub-01 to sub-12), each with one session (ses-01) holding one recording of task AVCI: 12 SNIRF files (nirs/*_nirs.snirf), each with _nirs.json, _channels.tsv, _events.tsv, _optodes.tsv and _coordsystem.json.
+- Every recording has 104 channels (NIRSCWAMPLITUDE), 16 sources and 23 detectors, and is sampled at 3.90625 Hz; recordings last 31.5 to 33.6 minutes, 6.521 h in total.
+- 576 events over the 12 events.tsv files.
+- participants.tsv has the column participant_id only.
+- sourcedata/: the release files as downloaded (mendeley_377b4ff8p6/), sourcedata/README, the source licence and the subject map; code/: conversion code and checks.
+
 ## Participants
 
 - participants.tsv lists the 12 converted subjects. The release has no per-subject demographic table, so only participant_id is given.
@@ -34,10 +42,9 @@ Data reported in Shader et al., (2022) Contralateral dominance to speech in the 
 ## Conversion
 
 - SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. sourcedata/subject_map.tsv gives the source code of each BIDS label.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 12 of 12 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
 
 ## Optode positions
 
