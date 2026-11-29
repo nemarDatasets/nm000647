@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Auditory- and visual-evoked activity in newly implanted adult CI recipients (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant (CI) recipients performing an auditory and visual evoked-activity task (AVCI). Recordings were made with a continuous-wave NIRx system (760 and 850 nm; 104 channels; 16 sources, 23 detectors) and converted to BIDS-NIRS in SNIRF format. The data support investigation of cortical responses, including contralateral dominance to speech, in the auditory cortex immediately after cochlear implantation.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at 3.90625 Hz using 16 sources and 23 detectors (104 channels) at wavelengths of 760 and 850 nm. Each participant completed one session of about 31.5 to 33.6 minutes of the AVCI task. Optode positions come from the NIRx probe template. Raw SNIRF data were converted to BIDS without filtering or resampling.",
+  "title": "Auditory- and visual-evoked activity in newly implanted adult CI recipients",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant recipients during an auditory and visual task (AVCI). Continuous-wave recordings (760 and 850 nm, 104 channels, 16 sources and 23 detectors) cover the auditory cortex and surrounding regions, and were collected to study cortical responses to speech immediately after implantation. The data are a BIDS-NIRS (SNIRF) conversion of a public Mendeley Data release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx system at 760 and 850 nm, sampled at 3.90625 Hz, with 16 sources and 23 detectors giving 104 channels. Each subject had one session of about 32 minutes. Optode positions come from the NIRx probe template, not individual digitisation. Events are stored as source trigger codes.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,10 +23,12 @@
       "term": "speech perception"
     },
     {
-      "term": "cross-modal plasticity"
+      "term": "visual-evoked activity"
     },
     {
-      "term": "SNIRF"
+      "term": "Cochlear Implants",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003054"
     }
   ],
   "related_identifiers": [
@@ -66,7 +68,6 @@
     ".json",
     ".mat",
     ".md",
-    ".png",
     ".py",
     ".set",
     ".sh",
@@ -78,5 +79,5 @@
     ".wl2",
     ".yml"
   ],
-  "source_hash": "df1e4246c4fd76fcf0884e3e8c573d6ffca8ab7686bf30539b3269b68676c809"
+  "source_hash": "e91ad30bc47ff587c517ad9741679a62ebdcae34c1d61762a45f9ef7904919ce"
 }
