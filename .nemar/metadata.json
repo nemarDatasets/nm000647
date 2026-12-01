@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Auditory- and visual-evoked activity in newly implanted adult CI recipients",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant (CI) recipients, acquired with a NIRx continuous-wave system (760 and 850 nm) during an auditory and visual evoked-activity task (AVCI). It supports investigation of cortical responses to speech immediately after cochlear implantation, including contralateral dominance in the auditory cortex. Data are provided in BIDS-NIRS format as SNIRF files, converted from the public Mendeley Data release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at 3.90625 Hz using 16 sources and 23 detectors (104 channels) at wavelengths of 760 and 850 nm. Each participant had one session of about 31.5 to 33.6 minutes. Optode positions come from the NIRx probe template rather than individual digitisation.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant recipients, collected during auditory and visual stimulation. The data accompany a study of contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation. This release is a signal-identical BIDS-NIRS (SNIRF) conversion of the original public Mendeley Data deposit.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at 760 and 850 nm, using 16 sources and 23 detectors (104 channels) at a 3.90625 Hz sampling rate. Each participant has one recording of about 32 minutes of the AVCI task. Optode positions come from a template.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,10 +23,17 @@
       "term": "speech perception"
     },
     {
-      "term": "visual evoked activity"
+      "term": "visual-evoked activity"
     },
     {
-      "term": "SNIRF"
+      "term": "Cochlear Implants",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003054"
+    },
+    {
+      "term": "Auditory Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001303"
     }
   ],
   "related_identifiers": [
@@ -77,5 +84,5 @@
     ".wl2",
     ".yml"
   ],
-  "source_hash": "f2085b66dc98d4753df96d26ff42f682ffa231c96207b4ba680f86e9fc3fde0b"
+  "source_hash": "8dccc6cdab786d9827da4ed6c6ac0bb2f50d198ca3cbcac89eb3a801e9d24c4f"
 }
