@@ -15,7 +15,7 @@
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "4efc8a880f",
       "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "Description": "Conversion of the public release to BIDS-NIRS for this NEMAR deposit"
     }
   ],
   "SourceDatasets": [
@@ -27,5 +27,5 @@
   "EthicsApprovals": [
     "Royal Victorian Eye and Ear Hospital human ethics committee"
   ],
-  "Version": "1.0.4"
+  "Version": "1.0.5"
 }
