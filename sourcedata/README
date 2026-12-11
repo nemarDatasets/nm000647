@@ -1,27 +1,10 @@
-# sourcedata of this private NEMAR copy
+# sourcedata of this NEMAR deposit
 
-## mendeley_377b4ff8p6/: the original release, exactly as downloaded
+## Provenance of Mendeley Data release 10.17632/377b4ff8p6.1 (Version 1)
 
-- Source: mendeley mendeley:377b4ff8p6, URL https://doi.org/10.17632/377b4ff8p6
+- Source: Mendeley Data `10.17632/377b4ff8p6.1` (Version 1), URL https://data.mendeley.com/datasets/377b4ff8p6/1
 - Title (repository metadata): Auditory- and visual-evoked activity in newly implanted adult CI recipients
-- Retrieved: 2026-11-03T23:20:27Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
+- Creators / contributors: Maureen Shader, Robert Luke
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
-- Files: 120 of 120 original files (755,154,209 of 755,154,209 bytes), same relative paths as released. Archives are kept as released (not unpacked).
-- Checksums: mendeley_377b4ff8p6/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_sha256_match": 120}.
-- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 122 files) are not part of the release and are not included.
-
-## Privacy screen of the original files
-
-Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
-- Left out: 0 files (0 bytes); reasons (files): none. List: mendeley_377b4ff8p6/EXCLUDED.tsv.
-- Dates and times: 120 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
-- The BIDS validator does not read sourcedata/.
-
-## Paper
-
-- Not included as PDF (licence_not_allowed: the open-access licence does not allow redistribution (CC BY-NC-ND, cc by-nc-nd, cc-by-nc-nd)). Citation: Contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation, iScience 2022, https://doi.org/10.1016/j.isci.2022.104737.
-
-
-## Changes in version 1.0.3 (2026-11-29)
-
-Files under sourcedata/ were edited for the identifier screen; see CHANGES 1.0.3 for the list. The upstream record (SourceDatasets) still holds the original files.
+- Companion paper: Shader, M. J., Luke, R., & McKay, C. M. (2022). Contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation. *iScience*, 25(8), 104737. https://doi.org/10.1016/j.isci.2022.104737 (article PDF is CC BY-NC-ND and is not included).
+- Omitted redundant source files and crosswalks: all 120 upstream files formerly mirrored under `sourcedata/mendeley_377b4ff8p6/` (12 source `.snirf` files and 108 native NIRx `.evt`/`.hdr`/`.inf`/`.set`/`.tpl`/`.wl1`/`.wl2`/`_config.txt`/`_probeInfo.mat` files plus `MANIFEST.tsv` and `EXCLUDED.tsv`) and `sourcedata/subject_map.tsv` have been omitted from this BIDS repository so that only the 12 de-identified BIDS SNIRF recordings under `sub-01`..`sub-12/ses-01/nirs/` (with `MeasurementDate` set to `2021-01-01` and `DateOfBirth` removed) are distributed.

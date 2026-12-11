@@ -1,85 +1,58 @@
 # Auditory- and visual-evoked activity in newly implanted adult CI recipients
 
-NEMAR BIDS release of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.isci.2022.104737-blue)](https://doi.org/10.1016/j.isci.2022.104737)
 
-## Original description (repository metadata, shortened)
+NEMAR BIDS-NIRS release converted from the public Mendeley Data v1 fNIRS deposit (BIDS 1.10.0, SNIRF). Please cite the original release and companion paper.
 
-Data reported in Shader et al., (2022) Contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation,
+## Original description (repository metadata)
 
+Data reported in Shader et al. (2022), *Contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation*, iScience.
 
 ## Citation and contact
 
-Maureen Shader. "Auditory- and visual-evoked activity in newly implanted adult CI recipients". https://doi.org/10.17632/377b4ff8p6. This deposit is a signal-identical BIDS conversion of that release.
+Maureen Shader, Robert Luke (2022). "Auditory- and visual-evoked activity in newly implanted adult CI recipients" (Version 1). Mendeley Data. https://doi.org/10.17632/377b4ff8p6.1. This deposit is a BIDS-NIRS conversion of the 12 SNIRF recordings in that release preserving raw continuous-wave optical intensity sample values.
 
 ## Source
 
-- Repository: mendeley (mendeley:377b4ff8p6)
-- URL: https://doi.org/10.17632/377b4ff8p6
-- Creators (repository metadata): Maureen Shader
+- Repository: Mendeley Data (`10.17632/377b4ff8p6.1`, Version 1)
+- Dataset DOI: https://doi.org/10.17632/377b4ff8p6.1
+- URL: https://data.mendeley.com/datasets/377b4ff8p6/1
+- Creators / contributors (repository metadata): Maureen Shader (DataCite creator; Mendeley publisher), Robert Luke (Mendeley Data contributor)
 - Publication year: 2022
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper: doi:10.1016/j.isci.2022.104737 (Contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation) [paper link (confirmed, reverse;title)]
+- Associated paper: https://doi.org/10.1016/j.isci.2022.104737 (*Contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation*, iScience 25(8), 104737, 2022)
 
+## Licence and ethics status (2026-12-11)
 
-## Licence and ethics status (2026-12-01)
-
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: Royal Victorian Eye and Ear Hospital human ethics committee.
-
+- Licence recorded for this deposit: CC-BY-4.0 (matching Mendeley Data Version 1 `10.17632/377b4ff8p6.1`; full legal text in `LICENSE`).
+- Ethics approvals recorded in `dataset_description.json` (verbatim from Shader et al., 2022, `10.1016/j.isci.2022.104737`, Experimental model and subject details): "This study was approved by and conducted in accordance with the ethical standards of the Royal Victorian Eye and Ear Hospital human ethics committee, and all participants provided their written informed consent prior to testing."
 
 ## At a glance
 
-- 12 participant(s); 24 SNIRF recording(s); task(s): AVCI, AVCI.snirf; sampling 3.90625 Hz (conversion is signal-identical; details in Conversion below).
+- 12 participant(s); 1 session level (`ses-01`); 12 BIDS SNIRF recording(s); task(s): `AVCI`; sampling 3.90625 Hz; total duration 6.521 h (raw continuous-wave optical intensity preserved; details in Conversion below).
 
-## Contents of this copy
+## Contents of this copy (converted vs omitted upstream files)
 
-- Recordings converted: 12 of 12 selected (snirf files in the release); subjects: 12; total duration: 6.521 h.
-- fNIRS recording files found by the census, by format: {'snirf': 12, 'nirx': 12}. Only the snirf files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'inf': 12, 'mat': 12, 'tpl': 12, 'wl1': 12, 'set': 12, 'hdr': 12, 'evt': 12, 'wl2': 12}. They stay available from the source repository.
-- Tasks (BIDS task labels): AVCI.
-- Device (census): NIRx.
-- Wavelengths (census, nm): 760; 850.
-- Signal type (census): raw CW intensity (NIRx .wl1/.wl2); raw CW intensity (SNIRF dataType 1).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 1248}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
-
-## Files in this dataset (counted from the files)
-
-- 12 subjects (sub-01 to sub-12), each with one session (ses-01) holding one recording of task AVCI: 12 SNIRF files (nirs/*_nirs.snirf), each with _nirs.json, _channels.tsv, _events.tsv, _optodes.tsv and _coordsystem.json.
-- Every recording has 104 channels (NIRSCWAMPLITUDE), 16 sources and 23 detectors, and is sampled at 3.90625 Hz; recordings last 31.5 to 33.6 minutes, 6.521 h in total.
-- 576 events over the 12 events.tsv files.
-- participants.tsv has the column participant_id only.
-- sourcedata/: the release files as downloaded (mendeley_377b4ff8p6/), sourcedata/README, the source licence and the subject map; code/: conversion code and checks.
+- BIDS recordings converted and included: 12 SNIRF recordings (`sub-01` through `sub-12`, each with `ses-01/nirs/sub-*_ses-01_task-AVCI_nirs.snirf` and companion `_nirs.json`, `_channels.tsv`, `_events.tsv`, `_optodes.tsv`, and `_coordsystem.json`), totaling 6.521 hours.
+- Redundant upstream source copies omitted from this BIDS repository: Mendeley Data v1 (`10.17632/377b4ff8p6.1`) publishes two representations of the same 12 sessions (12 SNIRF files `sub-01_ses-01_task-AVCI.snirf`..`sub-12_ses-01_task-AVCI.snirf` and 12 native NIRx exports comprising 108 files across `.evt`, `.hdr`, `.inf`, `.set`, `.tpl`, `.wl1`, `.wl2`, `_config.txt`, and `_probeInfo.mat` with acquisition dates in their filenames). All 120 upstream source files in `sourcedata/mendeley_377b4ff8p6/` and `sourcedata/subject_map.tsv` are omitted from this BIDS tree so that no duplicate source copies, unscreened `.tpl`/`.set`/`.mat` files, or dated native filenames remain in the candidate; all original source files remain available at https://data.mendeley.com/datasets/377b4ff8p6/1.
+- Device and channels: NIRx continuous-wave fNIRS at 760 and 850 nm; every recording has 104 `NIRSCWAMPLITUDE` channels (16 sources, 23 detectors, 52 source-detector pairs x 2 wavelengths, including 8 short-separation pairs < 15 mm) sampled at 3.90625 Hz (31.5 to 33.6 minutes per recording).
+- Events: 576 events across the 12 `*_events.tsv` files (48 events per recording across source trigger codes `stim1.0`, `stim2.0`, `stim3.0`, and `stim15.0`; condition mapping to the auditory-only, visual-only, and control speech trials is not defined inside the upstream files so raw source codes are preserved without speculation).
 
 ## Participants
 
-- participants.tsv lists the 12 converted subjects. The release has no per-subject demographic table, so only participant_id is given.
-- Dataset title (repository metadata): newly implanted adult cochlear-implant (CI) recipients. See the associated paper (doi:10.1016/j.isci.2022.104737) for participant details; no per-subject demographics are converted.
+- `participants.tsv` lists the 12 newly implanted adult cochlear-implant (CI) recipients (`sub-01` to `sub-12`, `participant_id` column only; no per-subject demographic table is published in Mendeley Data v1).
 
 ## Conversion
 
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. sourcedata/subject_map.tsv gives the source code of each BIDS label.
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 12 of 12 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Signal arrays, time vectors, optode positions (3-D NIRx template coordinates in MNE head RAS frame, metres), and stimulus groups were copied from the 12 upstream Mendeley SNIRF files without filtering, resampling, cropping, or rescaling (12 of 12 open cleanly with `mne.io.read_raw_snirf`).
+- Header de-identification (reconciled with `CHANGES` 1.0.3): in `/nirs/metaDataTags` of all 12 BIDS SNIRF files, `SubjectID` is set to the BIDS `sub-*` label, `DateOfBirth` is blanked/dropped, and `MeasurementDate` is coarsened to 1 January of the recording year (`2021-01-01` (12 files)), matching `CHANGES` 1.0.3 (superseding earlier draft README text that mentioned month-level dates).
+- Subject labels: the 12 upstream Mendeley SNIRF files already carry anonymized `sub-01`..`sub-12` identifiers, which are preserved 1:1 as `sub-01`..`sub-12`; `sourcedata/subject_map.tsv` and all dated native NIRx filenames are omitted from the repository so no crosswalk or dated source codes can be reintroduced.
 
-## Optode positions
+## Quality-control derivatives
 
-- Positions stored in the source files were kept as they are (dimensions seen: [3]). Coordinate frame: Optode positions as stored in the source SNIRF files, not transformed. The files were written by MNE-Python and carry the tag MNE_coordFrame=4 (MNE head coordinates: RAS frame defined by nasion, LPA and RPA, which are stored among the probe landmarks), in metres. According to the census these positions come from the NIRx probe template, not from individual digitisation.
-- Census position class: (a) MNI / template 3D.
+- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, and `report.html`) generated during NEMAR curation under the same CC-BY-4.0 licence; it is not part of the upstream Mendeley Data archive.
 
-## Events
+## Source data and code
 
-- 576 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- Condition labels found by the census: stim1.0; stim15.0; stim2.0; stim3.0.
-
-## Known gaps
-
-- the event codes (source stim groups stim1.0, stim2.0, stim3.0, stim15.0; NIRx trigger codes 1, 2, 3, 15) are not described in the release files; trial_type keeps the source code, and its mapping to the auditory and visual conditions of the paper is not stated by the source.
-
-## Source data, code and quality checks (version 1.0.1)
-
-- sourcedata/mendeley_377b4ff8p6/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
-- Paper (not included as PDF: licence/availability): https://doi.org/10.1016/j.isci.2022.104737
+- `sourcedata/`: retains only `sourcedata/README` and `sourcedata/LICENCE-source.txt` documenting upstream provenance; obtain the original release files from https://doi.org/10.17632/377b4ff8p6.1.
+- `code/`: conversion scripts (`fnirs_bids` snapshot `4efc8a880f`), processing runner (`code/processing/fnirs_pipeline.py`), and aggregate unit/channel quality summaries (`code/qc/`).

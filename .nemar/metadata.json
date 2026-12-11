@@ -2,12 +2,13 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Auditory- and visual-evoked activity in newly implanted adult CI recipients",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant recipients, collected during auditory and visual stimulation. The data accompany a study of contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation. This release is a signal-identical BIDS-NIRS (SNIRF) conversion of the original public Mendeley Data deposit.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant recipients, collected during auditory and visual stimulation. The data accompany a study of contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation. This release is a sample-preserving BIDS-NIRS (SNIRF) conversion of the original public Mendeley Data deposit.",
   "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at 760 and 850 nm, using 16 sources and 23 detectors (104 channels) at a 3.90625 Hz sampling rate. Each participant has one recording of about 32 minutes of the AVCI task. Optode positions come from a template.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "Maureen Shader": {}
+    "Maureen Shader": {},
+    "Robert Luke": {}
   },
   "keywords": [
     {
@@ -38,7 +39,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "10.17632/377b4ff8p6",
+      "identifier": "10.17632/377b4ff8p6.1",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
     },
@@ -67,21 +68,13 @@
     "1024 MB (146 files)"
   ],
   "formats": [
-    ".evt",
-    ".hdr",
-    ".inf",
     ".json",
-    ".mat",
     ".md",
     ".py",
-    ".set",
     ".sh",
     ".snirf",
-    ".tpl",
     ".tsv",
     ".txt",
-    ".wl1",
-    ".wl2",
     ".yml"
   ],
   "source_hash": "8dccc6cdab786d9827da4ed6c6ac0bb2f50d198ca3cbcac89eb3a801e9d24c4f"

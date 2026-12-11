@@ -1,3 +1,8 @@
+1.0.6 2026-12-11
+  - Pinned versioned Mendeley Data DOI 10.17632/377b4ff8p6.1 (Version "1", https://data.mendeley.com/datasets/377b4ff8p6/1) in SourceDatasets, listed both Mendeley Data contributors (Maureen Shader, Robert Luke) in Authors, added root CC-BY-4.0 LICENSE file, and recorded the full verbatim Royal Victorian Eye and Ear Hospital human ethics committee approval sentence from Shader et al. (2022) in EthicsApprovals.
+  - Omitted sourcedata/subject_map.tsv and all 120 redundant upstream source files and manifests under sourcedata/mendeley_377b4ff8p6/ (12 duplicate source SNIRF copies and 108 dated native NIRx/.tpl/.set/.mat files) so only the 12 BIDS SNIRF recordings remain in the public tree and no crosswalk or dated native filenames can be reintroduced.
+  - Reconciled README with CHANGES 1.0.3 (confirming 12 BIDS SNIRF recordings of task AVCI with MeasurementDate set to 2021-01-01, 1 January of the recording year, and DateOfBirth blanked), removed stale private-copy and unconfirmed-licence wording across README, sourcedata/, and code/, and added the 4-file derivatives/neuralreport/ quality-control summary tracked in regular Git via .gitattributes.
+
 1.0.5 2026-12-01
   - Enrichment: deprivate GeneratedBy.
   - Enrichment: README citation section.

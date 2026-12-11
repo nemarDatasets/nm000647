@@ -4,28 +4,32 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Maureen Shader"
+    "Maureen Shader",
+    "Robert Luke"
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.17632/377b4ff8p6",
+    "https://doi.org/10.17632/377b4ff8p6.1",
+    "https://data.mendeley.com/datasets/377b4ff8p6/1",
     "https://doi.org/10.1016/j.isci.2022.104737"
   ],
   "GeneratedBy": [
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "4efc8a880f",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for this NEMAR deposit"
+      "CodeURL": "https://github.com/nemarDatasets/nm000647/tree/main/code",
+      "Description": "Conversion of the public Mendeley Data v1 release to BIDS-NIRS"
     }
   ],
   "SourceDatasets": [
     {
-      "URL": "https://doi.org/10.17632/377b4ff8p6"
+      "DOI": "10.17632/377b4ff8p6.1",
+      "URL": "https://data.mendeley.com/datasets/377b4ff8p6/1",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.isci.2022.104737).",
   "EthicsApprovals": [
-    "Royal Victorian Eye and Ear Hospital human ethics committee"
+    "This study was approved by and conducted in accordance with the ethical standards of the Royal Victorian Eye and Ear Hospital human ethics committee, and all participants provided their written informed consent prior to testing."
   ],
-  "Version": "1.0.5"
+  "Version": "1.0.6"
 }
