@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Auditory- and visual-evoked activity in newly implanted adult CI recipients",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant recipients, collected during auditory and visual stimulation. The data accompany a study of contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation. This release is a sample-preserving BIDS-NIRS (SNIRF) conversion of the original public Mendeley Data deposit.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at 760 and 850 nm, using 16 sources and 23 detectors (104 channels) at a 3.90625 Hz sampling rate. Each participant has one recording of about 32 minutes of the AVCI task. Optode positions come from a template.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 12 newly implanted adult cochlear implant recipients during auditory and visual stimulation. Recordings were acquired with a NIRx system at 760 and 850 nm, including short-separation channels, and are organized in BIDS-NIRS (SNIRF) format. The data accompany a study of contralateral dominance to speech in the auditory cortex immediately after cochlear implantation.",
+  "methods_description": "NIRx continuous-wave fNIRS at 760 and 850 nm with 16 sources and 23 detectors (52 source-detector pairs, including 8 short-separation pairs), sampled at 3.90625 Hz. Each recording lasted about 31.5 to 33.6 minutes and contained 48 events in the AVCI task.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,17 +24,12 @@
       "term": "speech perception"
     },
     {
-      "term": "visual-evoked activity"
+      "term": "SNIRF"
     },
     {
       "term": "Cochlear Implants",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D003054"
-    },
-    {
-      "term": "Auditory Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001303"
     }
   ],
   "related_identifiers": [
@@ -68,6 +63,7 @@
     "1024 MB (146 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -77,5 +73,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "8dccc6cdab786d9827da4ed6c6ac0bb2f50d198ca3cbcac89eb3a801e9d24c4f"
+  "source_hash": "d3a5cb513a0547dd76c67761c0c5f8a2d6fccf7dd4b149eb15939d96cdb148c4"
 }
