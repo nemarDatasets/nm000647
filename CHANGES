@@ -1,4 +1,4 @@
-1.0.7 2026-12-11
+1.0.7 2026-12-12
   - Correct the repository header in root LICENSE so it names NEMAR dataset nm000647 and its Mendeley Data Version 1 source release https://doi.org/10.17632/377b4ff8p6.1 (https://data.mendeley.com/datasets/377b4ff8p6/1) under CC-BY-4.0 (removing a stale copy-paste header), aligning dataset_description.json License, LICENSE, sourcedata/LICENCE-source.txt, and README on CC-BY-4.0. No data file changed.
   - Name is "Auditory- and visual-evoked activity in newly implanted adult CI recipients".
 
