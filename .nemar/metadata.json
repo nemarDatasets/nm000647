@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Auditory- and visual-evoked activity in newly implanted adult CI recipients",
-  "description": "Continuous-wave fNIRS recordings from 12 newly implanted adult cochlear implant recipients collected during auditory and visual stimulation. Data were recorded with a NIRx system at 760 and 850 nm, including short-separation channels, and are provided in BIDS-NIRS (SNIRF) format. The dataset supports study of cortical responses, including contralateral dominance to speech, immediately after cochlear implantation.",
-  "methods_description": "NIRx continuous-wave fNIRS recorded at 760 and 850 nm with 16 sources and 23 detectors (52 source-detector pairs, including 8 short-separation pairs), sampled at 3.90625 Hz. Each recording lasted about 31.5 to 33.6 minutes and contained 48 events in the AVCI task.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant recipients during auditory and visual stimulation. Data were acquired with a continuous-wave NIRx system (760 and 850 nm) using 104 channels, including short-separation channels, in a single session per participant. This is a BIDS-NIRS conversion of the public Mendeley Data release that accompanies a study of contralateral dominance to speech in the auditory cortex immediately after implantation.",
+  "methods_description": "Continuous-wave fNIRS recorded with a NIRx system at 760 and 850 nm, sampled at 3.90625 Hz. The montage had 16 sources and 23 detectors, giving 52 source-detector pairs, 8 of them short-separation (<15 mm). Each recording lasted about 31.5 to 33.6 minutes and contained 48 stimulus events. Raw intensity data were converted to SNIRF/BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,7 +27,9 @@
       "term": "visual-evoked activity"
     },
     {
-      "term": "SNIRF"
+      "term": "Cochlear Implants",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003054"
     }
   ],
   "related_identifiers": [
@@ -69,5 +71,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "1351b6b47fa3a95a8cb343e988e3ebcda3dcfce157f0206dbf7161519fe3bc5a"
+  "source_hash": "e9e70e2671380b9f1e3a79c44b7c982e2c8f6a454e25d20d6b08621a639ccd25"
 }
