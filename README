@@ -34,7 +34,7 @@ Maureen Shader, Robert Luke (2022). "Auditory- and visual-evoked activity in new
 ## Contents of this copy (converted vs omitted upstream files)
 
 - BIDS recordings converted and included: 12 SNIRF recordings (`sub-01` through `sub-12`, each with `ses-01/nirs/sub-*_ses-01_task-AVCI_nirs.snirf` and companion `_nirs.json`, `_channels.tsv`, `_events.tsv`, `_optodes.tsv`, and `_coordsystem.json`), totaling 6.521 hours.
-- Redundant upstream source copies omitted from this BIDS repository: Mendeley Data v1 (`10.17632/377b4ff8p6.1`) publishes two representations of the same 12 sessions (12 SNIRF files `sub-01_ses-01_task-AVCI.snirf`..`sub-12_ses-01_task-AVCI.snirf` and 12 native NIRx exports comprising 108 files across `.evt`, `.hdr`, `.inf`, `.set`, `.tpl`, `.wl1`, `.wl2`, `_config.txt`, and `_probeInfo.mat` with acquisition dates in their filenames). All 120 upstream source files in `sourcedata/mendeley_377b4ff8p6/` and `sourcedata/subject_map.tsv` are omitted from this BIDS tree so that no duplicate source copies, unscreened `.tpl`/`.set`/`.mat` files, or dated native filenames remain in the candidate; all original source files remain available at https://data.mendeley.com/datasets/377b4ff8p6/1.
+- Redundant upstream source copies omitted from this BIDS repository: Mendeley Data v1 (`10.17632/377b4ff8p6.1`) publishes two representations of the same 12 sessions (12 SNIRF files `sub-01_ses-01_task-AVCI.snirf`..`sub-12_ses-01_task-AVCI.snirf` and 12 native NIRx exports comprising 108 files across `.evt`, `.hdr`, `.inf`, `.set`, `.tpl`, `.wl1`, `.wl2`, `_config.txt`, and `_probeInfo.mat` with acquisition dates in their filenames). All 120 upstream source files in `upstream source release` and `upstream source release` are omitted from this BIDS tree so that no duplicate source copies, unscreened `.tpl`/`.set`/`.mat` files, or dated native filenames remain in the candidate; all original source files remain available at https://data.mendeley.com/datasets/377b4ff8p6/1.
 - Device and channels: NIRx continuous-wave fNIRS at 760 and 850 nm; every recording has 104 `NIRSCWAMPLITUDE` channels (16 sources, 23 detectors, 52 source-detector pairs x 2 wavelengths, including 8 short-separation pairs < 15 mm) sampled at 3.90625 Hz (31.5 to 33.6 minutes per recording).
 - Events: 576 events across the 12 `*_events.tsv` files (48 events per recording across source trigger codes `stim1.0`, `stim2.0`, `stim3.0`, and `stim15.0`; condition mapping to the auditory-only, visual-only, and control speech trials is not defined inside the upstream files so raw source codes are preserved without speculation).
 
@@ -46,7 +46,7 @@ Maureen Shader, Robert Luke (2022). "Auditory- and visual-evoked activity in new
 
 - Signal arrays, time vectors, optode positions (3-D NIRx template coordinates in MNE head RAS frame, metres), and stimulus groups were copied from the 12 upstream Mendeley SNIRF files without filtering, resampling, cropping, or rescaling (12 of 12 open cleanly with `mne.io.read_raw_snirf`).
 - Header de-identification (reconciled with `CHANGES` 1.0.3): in `/nirs/metaDataTags` of all 12 BIDS SNIRF files, `SubjectID` is set to the BIDS `sub-*` label, `DateOfBirth` is blanked/dropped, and `MeasurementDate` is coarsened to 1 January of the recording year (`2021-01-01` (12 files)), matching `CHANGES` 1.0.3 (superseding earlier draft README text that mentioned month-level dates).
-- Subject labels: the 12 upstream Mendeley SNIRF files already carry anonymized `sub-01`..`sub-12` identifiers, which are preserved 1:1 as `sub-01`..`sub-12`; `sourcedata/subject_map.tsv` and all dated native NIRx filenames are omitted from the repository so no crosswalk or dated source codes can be reintroduced.
+- Subject labels: the 12 upstream Mendeley SNIRF files already carry anonymized `sub-01`..`sub-12` identifiers, which are preserved 1:1 as `sub-01`..`sub-12`; `upstream source release` and all dated native NIRx filenames are omitted from the repository so no crosswalk or dated source codes can be reintroduced.
 
 ## Quality-control derivatives
 
@@ -54,5 +54,5 @@ Maureen Shader, Robert Luke (2022). "Auditory- and visual-evoked activity in new
 
 ## Source data and code
 
-- `sourcedata/`: retains only `sourcedata/README` and `sourcedata/LICENCE-source.txt` documenting upstream provenance; obtain the original release files from https://doi.org/10.17632/377b4ff8p6.1.
-- `code/`: conversion scripts (`fnirs_bids` snapshot `4efc8a880f`), processing runner (`code/processing/fnirs_pipeline.py`), and aggregate unit/channel quality summaries (`code/qc/`).
+- `sourcedata/`: retains only `upstream source release` and `upstream source release` documenting upstream provenance; obtain the original release files from https://doi.org/10.17632/377b4ff8p6.1.
+- `code/`: conversion scripts (`fnirs_bids` snapshot `4efc8a880f`), processing runner (`conversion pipeline`), and aggregate unit/channel quality summaries (`conversion pipeline`).
