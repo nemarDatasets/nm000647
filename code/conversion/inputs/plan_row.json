@@ -1,0 +1,18 @@
+{
+ "id": "mendeley_377b4ff8p6",
+ "cid": "mendeley:377b4ff8p6",
+ "decision": "convert",
+ "reason": "",
+ "family": "snirf",
+ "fam_order": "1",
+ "hours": "6.52",
+ "participants": "12",
+ "format": "nirx; snirf",
+ "device": "NIRx",
+ "licence": "CC-BY-4.0",
+ "size_gb": "0.76",
+ "n_files": "120",
+ "bids_compliant": "no",
+ "local_path": "<PATH_TO_DATA>/mendeley/377b4ff8p6",
+ "title": "Auditory- and visual-evoked activity in newly implanted adult CI recipients"
+}

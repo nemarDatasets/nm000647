@@ -1,24 +1,31 @@
-1.0.7 2026-12-12
+1.0.8	2026-12-20
+  - code/ restored from commit b529d40 (it had been removed in dfeccb1) and scrubbed in place: local cluster paths replaced with <PATH_TO_DATA>, <PATH_TO_WORK> and <PATH_TO_GROUP> placeholders, login and campaign directory names removed, converter repository URL removed from GeneratedBy and review files, and 'private copy' wording removed from generated text. No file was deleted.
+  - dataset_description.json: Version set to 1.0.8 (was 1.0.7); GeneratedBy Name is now 'fnirs_bids converter (code/conversion/scripts/fnirs_bids)'.
+  - README: the garbled sentences about omitted upstream files and about sourcedata/ are rewritten to match the files on disk (sourcedata/ holds README and LICENCE-source.txt only); sampling rate 3.91 Hz stated; code/ and derivatives/neuralreport/ documented; ## Directory layout added.
+  - sourcedata/README rewritten to describe only the provenance files present; code/README no longer cites the absent sourcedata mirror as present.
+  - CHANGES: version headers use TAB separators.
+
+1.0.7	2026-12-12
   - Correct the repository header in root LICENSE so it names NEMAR dataset nm000647 and its Mendeley Data Version 1 source release https://doi.org/10.17632/377b4ff8p6.1 (https://data.mendeley.com/datasets/377b4ff8p6/1) under CC-BY-4.0 (removing a stale copy-paste header), aligning dataset_description.json License, LICENSE, upstream source release, and README on CC-BY-4.0. No data file changed.
   - Name is "Auditory- and visual-evoked activity in newly implanted adult CI recipients".
 
-1.0.6 2026-12-11
+1.0.6	2026-12-11
   - Pinned versioned Mendeley Data DOI 10.17632/377b4ff8p6.1 (Version "1", https://data.mendeley.com/datasets/377b4ff8p6/1) in SourceDatasets, listed both Mendeley Data contributors (Maureen Shader, Robert Luke) in Authors, added root CC-BY-4.0 LICENSE file, and recorded the full verbatim Royal Victorian Eye and Ear Hospital human ethics committee approval sentence from Shader et al. (2022) in EthicsApprovals.
   - Omitted upstream source release and all 120 redundant upstream source files and manifests under upstream source release (12 duplicate source SNIRF copies and 108 dated native NIRx/.tpl/.set/.mat files) so only the 12 BIDS SNIRF recordings remain in the public tree and no crosswalk or dated native filenames can be reintroduced.
   - Reconciled README with CHANGES 1.0.3 (confirming 12 BIDS SNIRF recordings of task AVCI with MeasurementDate set to 2021-01-01, 1 January of the recording year, and DateOfBirth blanked), removed stale private-copy and unconfirmed-licence wording across README, sourcedata/, and code/, and added the 4-file derivatives/neuralreport/ quality-control summary tracked in regular Git via .gitattributes.
 
-1.0.5 2026-12-01
+1.0.5	2026-12-01
   - Enrichment: deprivate GeneratedBy.
   - Enrichment: README citation section.
   - Enrichment: README licence/ethics status.
   - Enrichment: README at-a-glance.
   - Version in dataset_description.json set to 1.0.5 (was 1.0.4).
 
-1.0.4 2026-11-29
+1.0.4	2026-11-29
   - README title set to the dataset Name "Auditory- and visual-evoked activity in newly implanted adult CI recipients" (it was "Auditory- and visual-evoked activity in newly implanted adult CI recipients (fNIRS)").
   - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
 
-1.0.3 2026-11-29
+1.0.3	2026-11-29
   - Name set to the upstream title "Auditory- and visual-evoked activity in newly implanted adult CI recipients" (it was "Auditory- and visual-evoked activity in newly implanted adult CI recipients (fNIRS)").
   - SNIRF metadata scrubbed in 24 BIDS recording(s): MeasurementDate set to 1 January of the recording year (24 tag(s) over tree and archives); identifier tags blanked: DateOfBirth x12. Signal data unchanged.
   - NIRx header/info files: Date set to 1 January of the recording year in 12 file(s) (time of day kept).
@@ -26,7 +33,7 @@
   - The QC plots in conversion pipeline can be regenerated with the conversion code; the QC summary in the README is unchanged.
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
 
-1.0.2 2026-11-29
+1.0.2	2026-11-29
   - 2026-11-21: Name set to "Auditory- and visual-evoked activity in newly implanted adult CI recipients (fNIRS)" (it was "fNIRS of auditory and visual responses in newly implanted adult cochlear implant users (Shader et al. 2022)"); this is the Name of the first upload.
   - 2026-11-21: dataset_description.json: EthicsApprovals added.
   - 2026-11-21: Privacy correction: identifying values masked in 12 file(s).
@@ -37,12 +44,12 @@
   - Version in dataset_description.json set to 1.0.2.
   - No data file changed.
 
-1.0.1 2026-11-05
+1.0.1	2026-11-05
   - sourcedata/ added: the original release files exactly as downloaded (120 files, 755,154,209 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (upstream source release).
   - code/ added: converter snapshot 4efc8a880f, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - conversion pipeline added: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
   - conversion pipeline added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python conversion pipeline --config conversion pipeline`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
   - Name changed to "fNIRS of auditory and visual responses in newly implanted adult cochlear implant users (Shader et al. 2022)" (was "Auditory- and visual-evoked activity in newly implanted adult CI recipients (fNIRS)").
 
-1.0.0 2026-11-05
+1.0.0	2026-11-05
   - Initial NEMAR copy: BIDS-NIRS conversion of the public source release.

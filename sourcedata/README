@@ -1,10 +1,18 @@
-# sourcedata of this NEMAR deposit
+# sourcedata/ of this NEMAR deposit
 
-## Provenance of Mendeley Data release 10.17632/377b4ff8p6.1 (Version 1)
+This folder holds provenance only. It contains no upstream data files.
+
+- `LICENCE-source.txt`: the licence of the source release (CC-BY-4.0) and where it is stated.
+- `README`: this file.
+
+## Source release
 
 - Source: Mendeley Data `10.17632/377b4ff8p6.1` (Version 1), URL https://data.mendeley.com/datasets/377b4ff8p6/1
 - Title (repository metadata): Auditory- and visual-evoked activity in newly implanted adult CI recipients
 - Creators / contributors: Maureen Shader, Robert Luke
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see `LICENCE-source.txt`.
 - Companion paper: Shader, M. J., Luke, R., & McKay, C. M. (2022). Contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation. *iScience*, 25(8), 104737. https://doi.org/10.1016/j.isci.2022.104737 (article PDF is CC BY-NC-ND and is not included).
-- Omitted redundant source files and crosswalks: all 120 upstream files formerly mirrored under `sourcedata/mendeley_377b4ff8p6/` (12 source `.snirf` files and 108 native NIRx `.evt`/`.hdr`/`.inf`/`.set`/`.tpl`/`.wl1`/`.wl2`/`_config.txt`/`_probeInfo.mat` files plus `MANIFEST.tsv` and `EXCLUDED.tsv`) and `sourcedata/subject_map.tsv` have been omitted from this BIDS repository so that only the 12 de-identified BIDS SNIRF recordings under `sub-01`..`sub-12/ses-01/nirs/` (with `MeasurementDate` set to `2021-01-01` and `DateOfBirth` removed) are distributed.
+
+## Omitted files
+
+The source release has 120 files: 12 duplicate SNIRF copies and 108 native NIRx export files. All 120 were omitted, together with the manifest files that accompanied them, so that only the 12 de-identified BIDS SNIRF recordings under `sub-01` to `sub-12/ses-01/nirs/` are distributed. Obtain the originals from the source DOI above.

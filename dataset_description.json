@@ -14,7 +14,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter (code/conversion/scripts/fnirs_bids)",
       "Version": "4efc8a880f",
       "Description": "Conversion of the public Mendeley Data v1 release to BIDS-NIRS"
     }
@@ -30,5 +30,5 @@
   "EthicsApprovals": [
     "This study was approved by and conducted in accordance with the ethical standards of the Royal Victorian Eye and Ear Hospital human ethics committee, and all participants provided their written informed consent prior to testing."
   ],
-  "Version": "1.0.7"
+  "Version": "1.0.8"
 }

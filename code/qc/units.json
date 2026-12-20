@@ -1,0 +1,81 @@
+{
+ "id": "mendeley_377b4ff8p6",
+ "qc_version": "qc-1",
+ "tree": "<PATH_TO_WORK>/data/mendeley_377b4ff8p6/bids",
+ "n_recordings": 12,
+ "n_read": 12,
+ "read_errors": [],
+ "by_type": {
+  "dtype_0": {
+   "recordings": 12,
+   "verdict": "INFO",
+   "verdict_counts": {
+    "INFO": 12
+   },
+   "reasons": {},
+   "units_channels_tsv": {
+    "n/a": 1236
+   },
+   "units_snirf": {
+    "none": 1236
+   },
+   "median_channel_sd_p50": 0.00958702,
+   "median_channel_sd_range": [
+    0.0053794,
+    0.0177884
+   ],
+   "median_level_p50": 0.282498,
+   "magnitude_suggests": {},
+   "flag_examples": []
+  },
+  "raw": {
+   "recordings": 12,
+   "verdict": "OK",
+   "verdict_counts": {
+    "OK": 12
+   },
+   "reasons": {},
+   "units_channels_tsv": {
+    "n/a": 12
+   },
+   "units_snirf": {
+    "none": 12
+   },
+   "median_channel_sd_p50": 0.00810268,
+   "median_channel_sd_range": [
+    0.00284622,
+    0.0363668
+   ],
+   "median_level_p50": 0.192777,
+   "magnitude_suggests": {},
+   "flag_examples": []
+  }
+ },
+ "sampling": {
+  "sfreq_sidecar": {
+   "3.90625": 12
+  },
+  "n_mismatch_gt1pct": 0,
+  "max_rel_err": 0.0,
+  "time_unit": {
+   "s": 12
+  },
+  "n_time_not_increasing": 0,
+  "n_time_gaps": 0,
+  "n_duration_mismatch": 0,
+  "examples": []
+ },
+ "events": {
+  "recordings_with_events_tsv": 12,
+  "events_total": 576,
+  "n_nonnumeric_onset": 0,
+  "n_before_start": 0,
+  "n_after_end": 0,
+  "n_end_after_recording": 0,
+  "recordings_units_suspect": {},
+  "examples_outside": []
+ },
+ "problems": [],
+ "verdict": "OK",
+ "seconds": 2.5
+}
