@@ -55,4 +55,7 @@ Maureen Shader, Robert Luke (2022). "Auditory- and visual-evoked activity in new
 ## Source data and code
 
 - `sourcedata/`: retains only `upstream source release` and `upstream source release` documenting upstream provenance; obtain the original release files from https://doi.org/10.17632/377b4ff8p6.1.
-- `code/`: conversion scripts (`fnirs_bids` snapshot `4efc8a880f`), processing runner (`conversion pipeline`), and aggregate unit/channel quality summaries (`conversion pipeline`).
+
+## Sampling Rate
+- Sampling rate: 3.91 Hz.
+
