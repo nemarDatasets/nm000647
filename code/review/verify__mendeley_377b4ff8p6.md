@@ -1,7 +1,0 @@
-VERIFY: RESOLVED
-P1-1 RESOLVED work/mendeley_377b4ff8p6/bids: 12 events.tsv (one per run); gate_report events expected 576 == tsv 576 (48 x 12); trial_type keeps source code (1.0/2.0/3.0/15.0), duration 5.0, value 1.0; known_gaps states code meaning not given by source. Code: code/4efc8a880f/scripts/fnirs_bids/snirf_io.py:26 STIM_RX = stim[^/]*, used in read_snirf (l.127).
-P1-2 RESOLVED snirf_io.py:291 source_event_rows now matches STIM_RX (not stim\d+) and reads straight from HDF5; gate_report events src_stim_rows 576 == expected 576. (Optional .evt twin cross-check not implemented; listed by fixer as P2 NEEDS_CODE, not required for this dataset since the SNIRF count now equals the 48-row .evt count x12.)
-P1-3 RESOLVED bids/README "Events": "576 events over all runs, one events.tsv per run with events"; the "carry no event markers" sentence is absent.
-P1-4 RESOLVED gate_report roundtrip mne_ok 12/12 (data_exact 12, time_equal 12); output sub-01 SNIRF stim groups are stim1..stim4 with name datasets 1.0/2.0/3.0/15.0 and data shapes 18/18/10/2 x3 unchanged; README "12 of 12 converted files open with mne.io.read_raw_snirf".
-Gate: STATE last line gated_ok (2026-11-05T00:30:52Z), gate_report verdict GATE_OK, validator 0 errors, privacy 0 findings. Snapshot converter_commit 4efc8a880f.
-Notes (not P0/P1): P2-1 coord_description now printed in README "Optode positions"; privacy gate still checks 0 tokens (P3-3, open).
