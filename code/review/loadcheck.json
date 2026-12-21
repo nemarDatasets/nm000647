@@ -1,0 +1,322 @@
+{
+ "id": "mendeley_377b4ff8p6",
+ "n_files": 12,
+ "checked": 12,
+ "files": [
+  {
+   "file": "sub-01/ses-01/nirs/sub-01_ses-01_task-AVCI_nirs.snirf",
+   "warnings": [],
+   "n_ch": 104,
+   "types": {
+    "fnirs_cw_amplitude": 104
+   },
+   "n_fnirs": 104,
+   "sfreq": 3.90625,
+   "n_times": 7768,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.38405924999999996
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/ses-01/nirs/sub-02_ses-01_task-AVCI_nirs.snirf",
+   "warnings": [],
+   "n_ch": 104,
+   "types": {
+    "fnirs_cw_amplitude": 104
+   },
+   "n_fnirs": 104,
+   "sfreq": 3.90625,
+   "n_times": 7717,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.38630565
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/ses-01/nirs/sub-03_ses-01_task-AVCI_nirs.snirf",
+   "warnings": [],
+   "n_ch": 104,
+   "types": {
+    "fnirs_cw_amplitude": 104
+   },
+   "n_fnirs": 104,
+   "sfreq": 3.90625,
+   "n_times": 7602,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.261294
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/ses-01/nirs/sub-04_ses-01_task-AVCI_nirs.snirf",
+   "warnings": [],
+   "n_ch": 104,
+   "types": {
+    "fnirs_cw_amplitude": 104
+   },
+   "n_fnirs": 104,
+   "sfreq": 3.9062500000000004,
+   "n_times": 7556,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.26578335
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/ses-01/nirs/sub-05_ses-01_task-AVCI_nirs.snirf",
+   "warnings": [],
+   "n_ch": 104,
+   "types": {
+    "fnirs_cw_amplitude": 104
+   },
+   "n_fnirs": 104,
+   "sfreq": 3.90625,
+   "n_times": 7754,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2413074
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/ses-01/nirs/sub-06_ses-01_task-AVCI_nirs.snirf",
+   "warnings": [],
+   "n_ch": 104,
+   "types": {
+    "fnirs_cw_amplitude": 104
+   },
+   "n_fnirs": 104,
+   "sfreq": 3.90625,
+   "n_times": 7389,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.27940485
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/ses-01/nirs/sub-07_ses-01_task-AVCI_nirs.snirf",
+   "warnings": [],
+   "n_ch": 104,
+   "types": {
+    "fnirs_cw_amplitude": 104
+   },
+   "n_fnirs": 104,
+   "sfreq": 3.9062500000000004,
+   "n_times": 7795,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.25428355
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-08/ses-01/nirs/sub-08_ses-01_task-AVCI_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 104,
+   "types": {
+    "fnirs_cw_amplitude": 104
+   },
+   "n_fnirs": 104,
+   "sfreq": 3.90625,
+   "n_times": 7632,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.32044
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09/ses-01/nirs/sub-09_ses-01_task-AVCI_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 104,
+   "types": {
+    "fnirs_cw_amplitude": 104
+   },
+   "n_fnirs": 104,
+   "sfreq": 3.90625,
+   "n_times": 7715,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.25738265
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/ses-01/nirs/sub-10_ses-01_task-AVCI_nirs.snirf",
+   "warnings": [],
+   "n_ch": 104,
+   "types": {
+    "fnirs_cw_amplitude": 104
+   },
+   "n_fnirs": 104,
+   "sfreq": 3.90625,
+   "n_times": 7469,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2784625
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-11/ses-01/nirs/sub-11_ses-01_task-AVCI_nirs.snirf",
+   "warnings": [],
+   "n_ch": 104,
+   "types": {
+    "fnirs_cw_amplitude": 104
+   },
+   "n_fnirs": 104,
+   "sfreq": 3.90625,
+   "n_times": 7435,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.31653180000000003
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-12/ses-01/nirs/sub-12_ses-01_task-AVCI_nirs.snirf",
+   "warnings": [],
+   "n_ch": 104,
+   "types": {
+    "fnirs_cw_amplitude": 104
+   },
+   "n_fnirs": 104,
+   "sfreq": 3.9062500000000004,
+   "n_times": 7873,
+   "sidecar_sfreq": 3.90625,
+   "sfreq_match": true,
+   "events_tsv": 48,
+   "annotations": 48,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2351577
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 1248
+ },
+ "sfreqs": [
+  3.90625,
+  3.9062500000000004
+ ],
+ "annotations_total": 576,
+ "verdict": "LOAD_OK",
+ "seconds": 6.9
+}

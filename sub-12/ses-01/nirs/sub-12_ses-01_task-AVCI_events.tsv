@@ -1,4 +1,4 @@
-onset	duration	trial_type	value
+onset	duration	trial_type	amplitude
 24.576	5.0	15.0	1.0
 45.056	5.0	2.0	1.0
 84.992	5.0	1.0	1.0

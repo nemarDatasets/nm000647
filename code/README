@@ -1,0 +1,12 @@
+# code/ of this NEMAR deposit
+
+Scripts used to produce and check this copy. Local paths and login or campaign names were replaced by placeholders: `<PATH_TO_DATA>` (source data root), `<PATH_TO_WORK>` (work root) and `<PATH_TO_GROUP>` (group share root). Contact addresses were replaced with `contact@example.org`. The shell scripts in `pipeline/` check the matching environment variables before they run. The Python scripts contain the placeholders and need them replaced with real directories before use.
+
+- conversion/scripts/: the fnirs_bids converter at commit 4efc8a880f (the commit named in GeneratedBy), with this dataset's config `fnirs_bids/configs/mendeley_377b4ff8p6.json`, and census helpers in `fnirs500/`.
+- conversion/inputs/: the census/plan record the converter reads for this dataset (`plan_row.json`).
+- conversion/reproduce.py, run.sh, requirements.txt: re-run the conversion. `run.sh` reads the upstream files from `sourcedata/mendeley_377b4ff8p6/`, which this repository does not contain (they were omitted; see the README). It therefore needs those files supplied at that location.
+- pipeline/: gate, load-check, deposit, QC and enrichment scripts used by the campaign.
+- review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
+- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv); diagnostic plots omitted; see qc/README.
+- processing/: config.py (MNE-BIDS-Pipeline-style settings) and fnirs_pipeline.py: one-command processing into derivatives/fnirs-pipeline/, which is created when the pipeline runs and is not part of this copy; see processing/README.
+- summary.json: conversion summary written by the converter.
