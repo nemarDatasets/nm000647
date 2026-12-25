@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Auditory- and visual-evoked activity in newly implanted adult CI recipients",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant recipients performing an auditory and visual evoked-activity task (AVCI). Data were acquired with a NIRx continuous-wave system at 760 and 850 nm using 104 channels, including short-separation channels, and are provided in BIDS-NIRS format as SNIRF files. The dataset is a BIDS conversion of the Mendeley Data release that accompanies a study of contralateral dominance to speech in the auditory cortex immediately after implantation.",
-  "methods_description": "NIRx continuous-wave fNIRS at 760 and 850 nm with 16 sources and 23 detectors, giving 52 source-detector pairs (104 channels), 8 of them short-separation pairs under 15 mm. Sampling rate was 3.90625 Hz, and each recording lasted 31.5 to 33.6 minutes with 48 events. Raw continuous-wave intensity values were preserved during conversion to SNIRF/BIDS.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 12 newly implanted adult cochlear implant recipients performing an auditory and visual evoked-activity task (AVCI). Recordings were made with a NIRx system at 760 and 850 nm, with 104 channels including short-separation channels, and total about 6.5 hours. It is a BIDS-NIRS conversion of the Mendeley Data release that accompanies a study of contralateral dominance to speech in the adult auditory cortex immediately after cochlear implantation.",
+  "methods_description": "NIRx continuous-wave fNIRS at 760 and 850 nm with 16 sources and 23 detectors, giving 52 source-detector pairs (including 8 short-separation pairs under 15 mm). Data were sampled at 3.90625 Hz, and each recording lasted 31.5 to 33.6 minutes. Each recording contains 48 events. Raw continuous-wave intensity was preserved in SNIRF format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,16 +15,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "cochlear implant"
+      "term": "Cochlear Implants",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003054"
     },
     {
-      "term": "auditory cortex"
+      "term": "Auditory Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001303"
     },
     {
       "term": "speech perception"
     },
     {
-      "term": "visual evoked activity"
+      "term": "auditory-visual evoked activity"
     },
     {
       "term": "SNIRF"
@@ -65,12 +70,11 @@
     ".json",
     ".md",
     ".py",
-    ".pyc",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
     ".yml"
   ],
-  "source_hash": "af4324e22c2de422f5eede4b9293fa934ced233e0913f4497a5d6f312a11e800"
+  "source_hash": "849d7388b1bdc1bb7d27327f53e9d063d9b515f5c5e40a5f613ea7571bbe7cc3"
 }
