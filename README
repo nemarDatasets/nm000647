@@ -1,5 +1,7 @@
 # Auditory- and visual-evoked activity in newly implanted adult CI recipients
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.isci.2022.104737-blue)](https://doi.org/10.1016/j.isci.2022.104737)
 
 NEMAR BIDS-NIRS release converted from the public Mendeley Data v1 fNIRS deposit (BIDS 1.10.0, SNIRF). Please cite the original release and companion paper.

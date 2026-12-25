@@ -1,4 +1,5 @@
 1.0.8	2026-12-20
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - code/ restored from commit b529d40 (it had been removed in dfeccb1) and scrubbed in place: local cluster paths replaced with <PATH_TO_DATA>, <PATH_TO_WORK> and <PATH_TO_GROUP> placeholders, login and campaign directory names removed, converter repository URL removed from GeneratedBy and review files, and 'private copy' wording removed from generated text. No file was deleted.
   - dataset_description.json: Version set to 1.0.8 (was 1.0.7); GeneratedBy Name is now 'fnirs_bids converter (code/conversion/scripts/fnirs_bids)'.
   - README: the garbled sentences about omitted upstream files and about sourcedata/ are rewritten to match the files on disk (sourcedata/ holds README and LICENCE-source.txt only); sampling rate 3.91 Hz stated; code/ and derivatives/neuralreport/ documented; ## Directory layout added.
