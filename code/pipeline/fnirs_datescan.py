@@ -5,7 +5,7 @@ read EDF headers (patient, recording, startdate) and BrainVision .vmrk 'New Segm
 only file, pattern name and count.  Usage: curation_step_datescan.py <tree> [--files listfile]
 Prints DATESCAN hits=<n> files=<m> edf_bad=<k> and exits 0.
 Allowlist (exact literal only, no pattern widening): the campaign directory name '<CAMPAIGN_DIR>' (our packaging text in
-nm000516/nm000470 provenance lines; not a recording or personal date) is blanked before matching (curation_step restart, 24 Oct)."""
+provenance lines; not a recording or personal date) is blanked before matching (curation_step restart, 24 Oct)."""
 import os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, "<PATH_TO_WORK>/harness")

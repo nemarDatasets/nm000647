@@ -1,3 +1,9 @@
+1.0.10	2026-12-26
+	- README: corrected the SubjectID header description (two-digit number, no sub- prefix), the origin of the subject labels, and the list of removed header tags.
+	- README: added the task description from the paper, event counts per source code, and the known SNIRF field omissions.
+	- participants.json: participant_id description now describes this dataset.
+	- code/pipeline: references to other datasets removed from two comments. No recording, channel or event file changed.
+
 1.0.9	2026-12-26
 	- Repacked all 12 SNIRF files cleanly into new HDF5 files with anonymized MeasurementDate 1985-01-01 and MeasurementTime 00:00:00 (0 residual date bytes).
 	- Regenerated regular-Git derivatives/neuralreport/report.html (12/12).
