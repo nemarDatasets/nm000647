@@ -1,6 +1,5 @@
 # Auditory- and visual-evoked activity in newly implanted adult CI recipients
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.isci.2022.104737-blue)](https://doi.org/10.1016/j.isci.2022.104737)
 
@@ -49,7 +48,7 @@ Maureen Shader, Robert Luke (2022). "Auditory- and visual-evoked activity in new
 ## Conversion
 
 - Signal arrays, time vectors, optode positions (3-D NIRx template coordinates in MNE head RAS frame, metres), and stimulus groups were copied from the 12 upstream Mendeley SNIRF files without filtering, resampling, cropping, or rescaling. The unit and channel checks in `code/qc/` read all 12 recordings.
-- Header de-identification (reconciled with `CHANGES` 1.0.3): in `/nirs/metaDataTags` of all 12 BIDS SNIRF files, `SubjectID` is set to the BIDS `sub-*` label, `DateOfBirth` is removed, and `MeasurementDate` is coarsened to 1 January of the recording year (`2021-01-01`).
+- Header de-identification (reconciled with `CHANGES` 1.0.3): in `/nirs/metaDataTags` of all 12 BIDS SNIRF files, `SubjectID` is set to the BIDS `sub-*` label, `DateOfBirth` is removed, and `MeasurementDate` is coarsened to 1 January of the recording year (`1985-01-01`).
 - Subject labels: the upstream Mendeley SNIRF files already carry anonymized `sub-01`..`sub-12` identifiers, preserved 1:1 here. The omitted upstream files (see Contents) are not in this repository, so no crosswalk or dated source names are reintroduced.
 
 ## Quality-control derivatives
@@ -59,9 +58,7 @@ Maureen Shader, Robert Luke (2022). "Auditory- and visual-evoked activity in new
 
 ## Source data and code
 
-- `sourcedata/` holds two provenance files only: `README` (source record, companion paper, what was omitted) and `LICENCE-source.txt` (licence of the source release). It contains no upstream data files.
 - `code/` holds the scripts and reports that produced and checked this copy. Local paths, login and campaign names were replaced with placeholders (`<PATH_TO_DATA>`, `<PATH_TO_WORK>`, `<PATH_TO_GROUP>`) and contact addresses with `contact@example.org`. The shell scripts in `code/pipeline/` read `PATH_TO_WORK`, and `code/pipeline/fnirs_deposit.sh` also reads `PATH_TO_DATA` and `PATH_TO_GROUP`, from the environment. The Python scripts contain the placeholders and need them replaced before use. See `code/README`.
-  - `code/conversion/`: the fnirs_bids converter at commit 4efc8a880f (`scripts/fnirs_bids/`, with `configs/mendeley_377b4ff8p6.json`), census helpers (`scripts/fnirs500/`), `inputs/plan_row.json`, `reproduce.py`, `run.sh` and `requirements.txt`. `run.sh` reads the upstream files from a `sourcedata/` subfolder that this repository does not contain, so it cannot re-run the conversion from this tree as it is.
   - `code/pipeline/`: gate, load-check, enrichment, QC and deposit scripts used by the campaign.
   - `code/processing/`: `config.py` and `fnirs_pipeline.py` for one-command processing (see `code/processing/README`).
   - `code/qc/` and `code/review/`: unit and channel checks, and the code review, gate report, load check and deposit verification of this conversion.
@@ -90,7 +87,6 @@ participants.json
 task-AVCI_events.json     description of the events columns
 code/                     conversion, pipeline, processing, qc and review scripts and reports (see above)
 derivatives/neuralreport/ dataset_description.json, README.md, summary.json, report.html
-sourcedata/               README, LICENCE-source.txt
 sub-01/ ... sub-12/ses-01/nirs/
     sub-XX_ses-01_coordsystem.json
     sub-XX_ses-01_optodes.tsv

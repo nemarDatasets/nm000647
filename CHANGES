@@ -1,3 +1,8 @@
+1.0.9	2026-12-26
+	- Repacked all 12 SNIRF files cleanly into new HDF5 files with anonymized MeasurementDate 1985-01-01 and MeasurementTime 00:00:00 (0 residual date bytes).
+	- Regenerated regular-Git derivatives/neuralreport/report.html (12/12).
+	- Updated README MeasurementDate to 1985-01-01 and removed leftover sourcedata/ references.
+
 1.0.8	2026-12-20
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - code/ restored from commit b529d40 (it had been removed in dfeccb1) and scrubbed in place: local cluster paths replaced with <PATH_TO_DATA>, <PATH_TO_WORK> and <PATH_TO_GROUP> placeholders, login and campaign directory names removed, converter repository URL removed from GeneratedBy and review files, and 'private copy' wording removed from generated text. No file was deleted.
