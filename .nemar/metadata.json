@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Auditory- and visual-evoked activity in newly implanted adult CI recipients",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant recipients performing an auditory and visual evoked-activity task (AVCI). Continuous-wave NIRx data at 760 and 850 nm were collected with 104 channels, including short-separation channels, in roughly 32-minute recordings per participant. It is a BIDS-NIRS conversion of a public Mendeley Data release that accompanies a study of contralateral dominance to speech in the auditory cortex immediately after cochlear implantation.",
-  "methods_description": "NIRx continuous-wave fNIRS recordings at 760 and 850 nm with 16 sources and 23 detectors (52 source-detector pairs, including 8 short-separation pairs), sampled at 3.90625 Hz. Each of the 12 participants has one session of about 31.5 to 33.6 minutes with 48 events. Raw continuous-wave intensity is preserved in SNIRF format.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant recipients. Participants followed a children's story presented in auditory-only or visual-only segments, plus silent control trials, while cortical activity was recorded with a continuous-wave NIRx system. The data are a BIDS-NIRS conversion of the public Mendeley Data release and support research on auditory cortex responses immediately after cochlear implantation.",
+  "methods_description": "Data were acquired with a NIRx NIRScout continuous-wave fNIRS system at 760 and 850 nm. Each recording has 16 sources and 23 detectors, giving 52 source-detector pairs including 8 short-separation pairs, with a sampling rate of 3.90625 Hz. Participants followed a story in randomly ordered auditory-only (55 dBA via the CI) or visual-only segments of 10-16 s, with 10 s silent control trials and random 15-30 s inter-trial intervals.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,7 +24,7 @@
       "term": "speech"
     },
     {
-      "term": "visual evoked activity"
+      "term": "audiovisual stimulation"
     },
     {
       "term": "SNIRF"
@@ -71,5 +71,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e8c5243d9e95ec2cbd357cea673e1adc61c8cf218d4502b062e0a5530380c54a"
+  "source_hash": "2c86d510b9dd9bbf15bcd8f1296a8ed7aa64bb39506bc514fc9249c0f9ee14ef"
 }
