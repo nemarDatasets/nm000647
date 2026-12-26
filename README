@@ -48,7 +48,7 @@ Maureen Shader, Robert Luke (2022). "Auditory- and visual-evoked activity in new
 ## Conversion
 
 - Signal arrays, time vectors, optode positions (3-D NIRx template coordinates in MNE head RAS frame, metres), and stimulus groups were copied from the 12 upstream Mendeley SNIRF files without filtering, resampling, cropping, or rescaling. The unit and channel checks in `code/qc/` read all 12 recordings.
-- Header de-identification (reconciled with `CHANGES` 1.0.3): in `/nirs/metaDataTags` of all 12 BIDS SNIRF files, `SubjectID` is set to the BIDS `sub-*` label, `DateOfBirth` is removed, and `MeasurementDate` is coarsened to 1 January of the recording year (`1985-01-01`).
+- Header de-identification (reconciled with `CHANGES` 1.0.3): in `/nirs/metaDataTags` of all 12 BIDS SNIRF files, `SubjectID` is set to the BIDS `sub-*` label, `DateOfBirth` is removed, and `MeasurementDate` is set to the fixed anonymized placeholder date `1985-01-01` (`00:00:00`) (`1985-01-01`).
 - Subject labels: the upstream Mendeley SNIRF files already carry anonymized `sub-01`..`sub-12` identifiers, preserved 1:1 here. The omitted upstream files (see Contents) are not in this repository, so no crosswalk or dated source names are reintroduced.
 
 ## Quality-control derivatives
