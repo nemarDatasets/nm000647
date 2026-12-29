@@ -1,4 +1,5 @@
-1.0.10	2026-12-26
+1.0.10	2026-12-29
+	- Name: source title kept, description added: fNIRS of 12 adults with cochlear implants listening to and watching a story.
 	- README and code/review/: wording on headers, subject labels and source files.
 	- README: added the task description from the paper, event counts per source code, and the known SNIRF field omissions.
 	- participants.json: participant_id description now describes this dataset. No recording, channel or event file changed.
@@ -8,7 +9,7 @@
 	- Regenerated derivatives/neuralreport/report.html (12/12).
 
 1.0.8	2026-12-20
-	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
+	- Original source files removed; no recording, channel or event file changed.
 	- code/: restored, with paths replaced by placeholders. GeneratedBy name and URL updated.
 	- README: files on disk, sampling rate 3.91 Hz, directory layout.
 

@@ -1,4 +1,4 @@
-# Auditory- and visual-evoked activity in newly implanted adult CI recipients
+# Auditory- and visual-evoked activity in newly implanted adult CI recipients: fNIRS of 12 adults with cochlear implants listening to and watching a story
 
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.isci.2022.104737-blue)](https://doi.org/10.1016/j.isci.2022.104737)
@@ -43,7 +43,7 @@ Maureen Shader, Robert Luke (2022). "Auditory- and visual-evoked activity in new
 
 ## Participants
 
-- `participants.tsv` lists the 12 newly implanted adult cochlear-implant (CI) recipients (`sub-01` to `sub-12`, `participant_id` column only; Mendeley Data v1 has no demographic table; Table 1 of the paper reports participant demographics).
+- `participants.tsv` lists the 12 newly implanted adult cochlear-implant (CI) recipients (`sub-01` to `sub-12`); its only column is `participant_id`.
 
 ## Task (from the paper)
 
@@ -55,7 +55,7 @@ Participants followed a children's story presented in short segments of 10 to 16
 
 - Signal arrays, time vectors, optode positions (3-D NIRx template coordinates in MNE head RAS frame, metres), and stimulus groups were copied from the 12 upstream Mendeley SNIRF files without filtering, resampling, cropping, or rescaling. The unit and channel checks in `code/qc/` read all 12 recordings.
 - Headers: in all 12 BIDS SNIRF files, `SubjectID` is the two-digit subject number (`01` to `12`), `MeasurementDate` is the placeholder `1985-01-01` and `MeasurementTime` is `00:00:00`. They hold no participant details and no recording date.
-- Subject labels: `sub-01` to `sub-12`, as in the release.
+- Subject labels: `sub-01` to `sub-12`.
 
 ## Quality-control derivatives
 

@@ -1,5 +1,5 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label, sub-01 to sub-12, the same as the subject folder names in the Mendeley Data release"
+    "Description": "BIDS subject label, sub-01 to sub-12"
   }
 }

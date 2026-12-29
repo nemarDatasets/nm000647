@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Auditory- and visual-evoked activity in newly implanted adult CI recipients`.
+Automated signal quality and feasibility summary for `Auditory- and visual-evoked activity in newly implanted adult CI recipients: fNIRS of 12 adults with cochlear implants listening to and watching a story`.
 
 - **QC Status**: PASSED
 - **Modality**: FNIRS

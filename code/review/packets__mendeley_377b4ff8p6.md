@@ -92,7 +92,7 @@
 ## dataset_description.json
 ```
 {
-  "Name": "Auditory- and visual-evoked activity in newly implanted adult CI recipients (fNIRS)",
+  "Name": "Auditory- and visual-evoked activity in newly implanted adult CI recipients: fNIRS of 12 adults with cochlear implants listening to and watching a story",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -148,7 +148,7 @@ sub-12
 ```
 ## README
 ```
-# Auditory- and visual-evoked activity in newly implanted adult CI recipients (fNIRS)
+# Auditory- and visual-evoked activity in newly implanted adult CI recipients: fNIRS of 12 adults with cochlear implants listening to and watching a story
 
 Copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please obtain and cite the original release.
 
