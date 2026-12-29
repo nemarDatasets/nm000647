@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Auditory- and visual-evoked activity in newly implanted adult CI recipients",
-  "description": "This dataset contains continuous-wave fNIRS recordings from 12 newly implanted adult cochlear implant recipients performing an auditory- and visual-evoked story-listening task. Data were collected with a NIRx NIRScout (760 and 850 nm, 104 channels including short-separation channels) and converted to BIDS-NIRS from the original Mendeley Data release. It supports study of auditory cortex responses, including contralateral dominance to speech, immediately after cochlear implantation.",
-  "methods_description": "Participants followed a children's story presented in 10-16 s segments, randomly auditory-only (55 dBA loudspeaker, heard through the newly implanted CI) or visual-only, plus 10 s silent control trials, separated by random 15-30 s intervals. Data were acquired with a NIRx NIRScout continuous-wave system at 3.90625 Hz using 16 sources and 23 detectors (52 source-detector pairs, including 8 short-separation pairs) at 760 and 850 nm.",
+  "title": "Auditory- and visual-evoked activity in newly implanted adult CI recipients: fNIRS of 12 adults with cochlear implants listening to and watching a story",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant recipients who listened to and watched a children's story presented in auditory-only, visual-only and silent control segments. Data were acquired with a NIRx continuous-wave system (760 and 850 nm, 104 channels including short-separation channels) and are provided in BIDS-NIRS format as SNIRF files. The data support investigation of auditory cortex responses, including contralateral dominance to speech, immediately after cochlear implantation.",
+  "methods_description": "NIRx NIRScout continuous-wave fNIRS recorded at 760 and 850 nm with 16 sources and 23 detectors (52 source-detector pairs, including 8 short-separation pairs) sampled at 3.90625 Hz. Participants followed a children's story in 10-16 s segments, randomly auditory-only (loudspeaker at 55 dBA, heard through the new CI) or visual-only, with 10 s silent control trials and 15-30 s random inter-segment intervals.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -60,7 +60,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.07 GB (158 files)"
+    "76.12 MB (13 files)"
   ],
   "formats": [
     ".html",
@@ -73,5 +73,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "32a223d89a8abcf20435c4d39a1c0c4d0eb8808e7f0950315f743bdaf96ee7fb"
+  "source_hash": "cc1b0bbb08e6626de1a1ac145ae614c0c44a5d903e21f4be0bf943a0123d89c6"
 }
