@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Auditory- and visual-evoked activity in newly implanted adult CI recipients",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant recipients. Participants followed a children's story presented in auditory-only or visual-only segments, plus silent control trials, while cortical activity was recorded with a continuous-wave NIRx system. The data are a BIDS-NIRS conversion of the public Mendeley Data release and support research on auditory cortex responses immediately after cochlear implantation.",
-  "methods_description": "Data were acquired with a NIRx NIRScout continuous-wave fNIRS system at 760 and 850 nm. Each recording has 16 sources and 23 detectors, giving 52 source-detector pairs including 8 short-separation pairs, with a sampling rate of 3.90625 Hz. Participants followed a story in randomly ordered auditory-only (55 dBA via the CI) or visual-only segments of 10-16 s, with 10 s silent control trials and random 15-30 s inter-trial intervals.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 12 newly implanted adult cochlear implant recipients performing an auditory- and visual-evoked story-listening task. Data were collected with a NIRx NIRScout (760 and 850 nm, 104 channels including short-separation channels) and converted to BIDS-NIRS from the original Mendeley Data release. It supports study of auditory cortex responses, including contralateral dominance to speech, immediately after cochlear implantation.",
+  "methods_description": "Participants followed a children's story presented in 10-16 s segments, randomly auditory-only (55 dBA loudspeaker, heard through the newly implanted CI) or visual-only, plus 10 s silent control trials, separated by random 15-30 s intervals. Data were acquired with a NIRx NIRScout continuous-wave system at 3.90625 Hz using 16 sources and 23 detectors (52 source-detector pairs, including 8 short-separation pairs) at 760 and 850 nm.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,13 +21,15 @@
       "term": "auditory cortex"
     },
     {
-      "term": "speech"
+      "term": "speech perception"
     },
     {
-      "term": "audiovisual stimulation"
+      "term": "audiovisual"
     },
     {
-      "term": "SNIRF"
+      "term": "Cochlear Implants",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003054"
     }
   ],
   "related_identifiers": [
@@ -71,5 +73,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "2c86d510b9dd9bbf15bcd8f1296a8ed7aa64bb39506bc514fc9249c0f9ee14ef"
+  "source_hash": "32a223d89a8abcf20435c4d39a1c0c4d0eb8808e7f0950315f743bdaf96ee7fb"
 }
