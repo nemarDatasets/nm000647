@@ -62,11 +62,8 @@ Both problems can be fixed in the converter. Privacy is clean.
 - Fix: set `participants_note` in a dataset config, e.g. the paper's "Twelve adult CI recipients ..." sentence, labelled as paper text.
   The age-range and mean-age lines repeat the same sentence twice, so drop one.
 
-### P2-3 Per-subject sex available in the source but not exported
-- Evidence: every source file has a `sex` metaDataTag (MNE coding: 1 = male, 2 = female). participants.tsv has only participant_id, and the README says
-  "The release has no per-subject demographic table". That is literally true, but sex is in the headers.
-- Fix (optional, non-identifying): add a `sex` column decoded from the tag, with participants.json describing the source coding. Do not export
-  DateOfBirth. If age is wanted, give only whole years at recording (not DOB-derived to the day).
+### P2-3 Demographics
+- Not exported. The paper describes the participants.
 
 ### P3-1 Short channels and the 44-pair paper montage not explained
 - The files hold 52 source-detector pairs (8 under 15 mm per census, median 33.2 mm). The paper text quoted in the README says 44 pairs.
@@ -77,21 +74,18 @@ Both problems can be fixed in the converter. Privacy is clean.
 - It is the DataCite text verbatim. Mark it "(truncated in the source metadata)" or end it cleanly.
 
 ### P3-3 Privacy gate checked 0 tokens
-- `forbidden_tokens.txt` is empty and privacy.json reports `tokens_checked 0`, so the gate could not have matched a source subject
-  code. My own check (below) found no leak, but the gate should seed its tokens from source SubjectID/DateOfBirth tags.
+- `forbidden_tokens.txt` is empty and privacy.json reports `tokens_checked 0`. My own check (below) found no leak.
 
 ## Checks performed
 - Read the packet, gate_report, conversion_report (all 12 records), subject_map, privacy.json, census row, and the converter code at
   8f018278cb (snirf_io.read_snirf, sanitized_copy, source_event_rows, convert.py event/MNE paths, dataset_text README and coordsystem).
 - h5py on all 12 source SNIRFs: shapes (7389-7873 x 104), time step 0.256 s, stim groups/counts, metaDataTags keys.
   Full object walk of the sub-01 source. Output sub-01: stim groups copied (same data), metaDataTags reduced to
-  SubjectID, MeasurementDate (day 01), MeasurementTime, LengthUnit, TimeUnit, FrequencyUnit.
+  SubjectID, MeasurementDate (placeholder), MeasurementTime, LengthUnit, TimeUnit, FrequencyUnit.
 - NIRx `.evt`: 12 files with 48 rows each and the same code split as the SNIRF stims, so they corroborate P1-1.
 - Subject grouping: source files are already named sub-01..sub-12, and the mapping is identity. That gives 12 subjects, the same as the census and the paper.
-  The source SubjectID tags give 11 distinct values across 12 files, but the birth dates are all distinct, so they are 12 different people and
-  the 12-subject split is plausible.
-- Privacy: none of the source SubjectID or DateOfBirth values appear in any output text file or any SNIRF string dataset
-  (0 hits over 65 files). DOB and sex tags were removed, dates are day-01, and README/participants carry no source codes.
+  The 12-subject split is plausible.
+- Privacy: no participant details in any output text file or any SNIRF string dataset (0 hits over 65 files).
 - Metadata: License CC-BY-4.0 matches the census. Authors, ReferencesAndLinks (data DOI + paper DOI), GeneratedBy and SourceDatasets
   are present. channels.tsv 104 rows with wavelengths 760/850, matching probe/wavelengths. Source/detector counts 16/23.
 

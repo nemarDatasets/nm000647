@@ -37,7 +37,7 @@ Maureen Shader, Robert Luke (2022). "Auditory- and visual-evoked activity in new
 ## Contents of this copy (converted vs omitted upstream files)
 
 - Converted and included: the 12 SNIRF recordings, one per participant (`sub-01/ses-01/nirs/` to `sub-12/ses-01/nirs/`), each with `_nirs.json`, `_channels.tsv`, `_events.tsv`, `_optodes.tsv` and `_coordsystem.json` companions, totaling 6.521 hours. The root `task-AVCI_events.json` describes the events columns.
-- Omitted from this repository: all 120 upstream files of Mendeley Data v1 (`10.17632/377b4ff8p6.1`). These are 12 duplicate SNIRF source copies (one per participant) and 108 native NIRx export files (`.evt`, `.hdr`, `.inf`, `.set`, `.tpl`, `.wl1`, `.wl2`, `_config.txt`, `_probeInfo.mat`) with acquisition dates in their filenames. None of them is in this repository. The originals remain at https://data.mendeley.com/datasets/377b4ff8p6/1.
+- Omitted from this repository: the 120 upstream files of Mendeley Data v1 (`10.17632/377b4ff8p6.1`): 12 SNIRF source files, which were converted, and 108 native NIRx export files.
 - Device and channels: NIRx continuous-wave fNIRS at 760 and 850 nm; every recording has 104 `NIRSCWAMPLITUDE` channels (16 sources, 23 detectors, 52 source-detector pairs x 2 wavelengths, including 8 short-separation pairs < 15 mm) sampled at 3.90625 Hz (31.5 to 33.6 minutes per recording).
 - Events: 576 events across the 12 `*_events.tsv` files. Each recording has 48: 18 of code `1.0`, 18 of `2.0`, 10 of `3.0` and 2 of `15.0`, each with the 5 s duration stored in the source SNIRF file. The upstream files do not say which condition each code is. The paper reports 18 auditory-only, 18 visual-only and 10 silent control trials per participant, so the count of code `3.0` matches the control trials, but codes `1.0` and `2.0` have equal counts and cannot be told apart from the counts alone. The two `15.0` events are not explained. `trial_type` therefore keeps the source codes.
 
@@ -54,8 +54,8 @@ Participants followed a children's story presented in short segments of 10 to 16
 - Known SNIRF limitations, left as they are: none of the 12 files has the `/formatVersion` field, and `dataType` is present in only 1 of the 104 `measurementList` groups per file. Strict SNIRF validators may report both.
 
 - Signal arrays, time vectors, optode positions (3-D NIRx template coordinates in MNE head RAS frame, metres), and stimulus groups were copied from the 12 upstream Mendeley SNIRF files without filtering, resampling, cropping, or rescaling. The unit and channel checks in `code/qc/` read all 12 recordings.
-- Header de-identification: in `/nirs/metaDataTags` of all 12 BIDS SNIRF files, `SubjectID` is set to the two-digit subject number without the `sub-` prefix (`01` to `12`), `MeasurementDate` is set to the fixed anonymized placeholder `1985-01-01` and `MeasurementTime` to `00:00:00`. The placeholder is not a recording date or year. The upstream date-of-birth and sex tags were removed and are not exported to `participants.tsv`.
-- Subject labels: the upstream SNIRF files and folders are already named `sub-01` to `sub-12`, and those labels are kept 1:1. The `SubjectID` tag inside the upstream SNIRF headers held a separate participant code, which was replaced as described above.
+- Headers: in all 12 BIDS SNIRF files, `SubjectID` is the two-digit subject number (`01` to `12`), `MeasurementDate` is the placeholder `1985-01-01` and `MeasurementTime` is `00:00:00`. They hold no participant details and no recording date.
+- Subject labels: `sub-01` to `sub-12`, as in the release.
 
 ## Quality-control derivatives
 
