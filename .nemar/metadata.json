@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Auditory- and visual-evoked activity in newly implanted adult CI recipients: fNIRS of 12 adults with cochlear implants listening to and watching a story",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 12 newly implanted adult cochlear implant recipients who listened to and watched a children's story presented in auditory-only, visual-only and silent control segments. Data were acquired with a NIRx continuous-wave system (760 and 850 nm, 104 channels including short-separation channels) and are provided in BIDS-NIRS format as SNIRF files. The data support investigation of auditory cortex responses, including contralateral dominance to speech, immediately after cochlear implantation.",
-  "methods_description": "NIRx NIRScout continuous-wave fNIRS recorded at 760 and 850 nm with 16 sources and 23 detectors (52 source-detector pairs, including 8 short-separation pairs) sampled at 3.90625 Hz. Participants followed a children's story in 10-16 s segments, randomly auditory-only (loudspeaker at 55 dBA, heard through the new CI) or visual-only, with 10 s silent control trials and 15-30 s random inter-segment intervals.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 12 newly implanted adult cochlear implant recipients who followed a children's story presented in auditory-only or visual-only segments, with silent control trials. It supports investigation of auditory and visual evoked cortical activity, including contralateral dominance to speech, immediately after cochlear implantation. The data are a BIDS-NIRS conversion of the public Mendeley Data release, preserving raw optical intensity in SNIRF format.",
+  "methods_description": "Data were acquired with a NIRx NIRScout continuous-wave fNIRS system at 760 and 850 nm, with 16 sources and 23 detectors (104 channels including 8 short-separation pairs), sampled at 3.90625 Hz. Participants followed a story in 10-16 s segments, either auditory-only (55 dBA loudspeaker, heard through the new CI only) or visual-only, with 10 s silent control trials and random 15-30 s intervals between segments.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,21 +15,26 @@
       "term": "fNIRS"
     },
     {
-      "term": "cochlear implant"
-    },
-    {
-      "term": "auditory cortex"
-    },
-    {
-      "term": "speech perception"
-    },
-    {
-      "term": "audiovisual"
-    },
-    {
       "term": "Cochlear Implants",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D003054"
+    },
+    {
+      "term": "Auditory Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001303"
+    },
+    {
+      "term": "Speech Perception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013067"
+    },
+    {
+      "term": "visual-evoked activity"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -73,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "cc1b0bbb08e6626de1a1ac145ae614c0c44a5d903e21f4be0bf943a0123d89c6"
+  "source_hash": "ba1fe1254cd4f47664128f5baa05726bb91148862d490ca9dd01c8ef980b66db"
 }
